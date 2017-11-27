@@ -1,0 +1,3 @@
+# Privacy Policy
+
+The Cherry app for Android requires to access your contact information in order to be able to show you other users who are using the app. The information collected through this permission will be used solely for discovery purposes and is not stored anywhere on our servers. Opting out of this permission will likely cause in zero discoverability and might hamper your experience using this app.
